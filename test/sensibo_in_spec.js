@@ -1,12 +1,10 @@
-var fs = require('fs')
-var path = require('path')
 var helper = require('node-red-node-test-helper')
 var sensibo = require('../sensibo.js')
 var config = require('./config_in')
 
-var credentialsPath = path.join(__dirname, 'credentials.js')
-var hasLiveCredentials = fs.existsSync(credentialsPath)
-var cred = hasLiveCredentials ? require('./credentials') : require('./credentials_sample')
+var testCredentials = require('./load_credentials')
+var hasLiveCredentials = testCredentials.live
+var cred = testCredentials.credentials
 
 var flow = config.flow
 var nodeCredentials = {
