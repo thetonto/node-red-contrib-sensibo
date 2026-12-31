@@ -1,9 +1,4 @@
-var fs = require('fs')
-var path = require('path')
-var credentialsPath = path.join(__dirname, 'credentials.js')
-var config = fs.existsSync(credentialsPath)
-  ? require('./credentials')
-  : require('./credentials_sample')
+var config = require('./load_credentials').credentials
 this.flow = [
 	{
 		"id": "n1",

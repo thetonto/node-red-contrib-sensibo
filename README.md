@@ -50,6 +50,8 @@ npm run check
 
 This runs both linting and the automated test suite. `npm publish` now also runs the same check automatically via `prepublishOnly`.
 
+Tests that talk to the Sensibo cloud are skipped by default because they control a real air conditioner: they turn it on, change its temperature and mode, then turn it off. To run them, copy `test/credentials_sample.js` to `test/credentials.js`, fill in your API key and pod ID, and set `SENSIBO_LIVE_TESTS=1` when running `npm test`.
+
 ## Features ##
 
 - Lookup of available pods via room name.
