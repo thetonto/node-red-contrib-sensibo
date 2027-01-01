@@ -49,3 +49,7 @@ Support for retreiving full device informationn so you can see all available fun
 **V 0.6.4**
 - Declared compatibility metadata for the Node-RED flow library: minimum Node-RED version (`>=3.0.0`) and Node.js engine (`>=18`).
 - Refreshed development dependencies (eslint, globals).
+
+**V 0.6.5**
+- Refreshed development dependencies to clear security alerts. No change to the node itself.
+- Tests that control a real air conditioner now only run when `SENSIBO_LIVE_TESTS=1` is set.
